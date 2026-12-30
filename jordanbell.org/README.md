@@ -1,2 +1,0 @@
-# jordanbell.org
-jordanbell.org
